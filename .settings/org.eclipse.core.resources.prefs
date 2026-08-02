@@ -1,0 +1,7 @@
+eclipse.preferences.version=1
+encoding//src/com/proyectogym/mvc/controllers/ClientsController.java=UTF-8
+encoding//src/com/proyectogym/mvc/controllers/GymClassController.java=UTF-8
+encoding//src/com/proyectogym/mvc/controllers/HomeController.java=UTF-8
+encoding//src/com/proyectogym/mvc/controllers/PaymentController.java=UTF-8
+encoding//src/com/proyectogym/mvc/models/dao/ClientDAO.java=UTF-8
+encoding//src/com/proyectogym/mvc/models/dao/TrainerDAO.java=UTF-8
